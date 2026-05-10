@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>DriveFlowW</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="fr">
+<h>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DriveFlow</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>  
+</head>
+<body>
+
+<!-- 🔥 LOADER -->
+<div id="loader">
+  <div class="loader-box">
+    🚗 Chargement...
+    <div class="bar"></div>
+  </div>
+</div>
+
+<!-- 🎮 START SCREEN -->
+<div id="startScreen">
+  <h1>🔥 DriveFlow</h1>
+  <p>Auto-écoles • Cours • Itinéraires intelligents</p>
+  <button id="startBtn">COMMENCER</button>
+</div>
+
+<!-- 👤 PAGE COMPTE -->
+<div id="accountPage" class="hidden">
+  <h2>👤 Connexion / Créer un compte</h2>
+  <input id="user" placeholder="Nom utilisateur">
+  <input id="pass" type="password" placeholder="Mot de passe">
+  <br><br>
+  <button id="register">Créer</button>
+  <button id="login">Connexion</button>
+  <button id="logout" class="hidden">🔓 Déconnexion</button>
+  <button id="backBtn">🔙 Retour</button>
+  <p id="authMsg"></p>
+</div>
+
+<!-- BOUTON COMPTE FIXE -->
+<button id="authBtn" style="position:fixed;top:10px;right:10px;z-index:1000;">👤 Compte</button>
+
+<!-- 📱 APP -->
+<div class="container" id="app">
+  <h1>🚗 Auto-écoles + Cours</h1>
+
+  <!-- MENU -->
+  <div id="menu">
+    <button id="autoBtn">🚗 Auto-écoles</button>
+    <button id="courseBtn">📘 Cours</button>
+    <button id="routeBtn">🧭 Itinéraire</button>
+  </div>
+
+  <!-- SEARCH -->
+  <input type="text" id="search" placeholder="Rechercher une auto-école...">
+
+  <!-- RESULT -->
+  <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
